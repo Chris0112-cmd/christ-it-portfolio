@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="IT student portfolio with a Minecraft-inspired developer interface.">
+  <title>Christian | IT Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="pixel-sky" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-cube">C</span><span>CHRISTIAN<span class="brand-dot">.DEV</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="navMenu">
+      <a href="#home" class="nav-link active">HOME</a>
+      <a href="#about" class="nav-link">ABOUT</a>
+      <a href="#skills" class="nav-link">SKILLS</a>
+      <a href="#projects" class="nav-link">PROJECTS</a>
+      <a href="#contact" class="nav-link">CONTACT</a>
+    </nav>
+    <span class="status"><i></i> AVAILABLE TO LEARN</span>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="tiny-cube"></span> PLAYER 01 / IT STUDENT</div>
+        <h1>BUILDING<br><span class="green-text">DIGITAL</span><br>WORLDS.</h1>
+        <p class="hero-lead">Hi, I'm <strong>Christian</strong> — an IT student exploring code, technology, and creative ways to solve problems.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">VIEW MY PROJECTS <span>↗</span></a>
+          <a class="btn btn-ghost" href="#about">ABOUT ME</a>
+        </div>
+        <div class="hero-meta"><span><b>01</b> LEARN</span><span><b>02</b> BUILD</span><span><b>03</b> IMPROVE</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="terminal-window">
+          <div class="terminal-head"><div class="window-dots"><i></i><i></i><i></i></div><span>player_profile.exe</span><span class="terminal-live">● ONLINE</span></div>
+          <div class="terminal-body">
+            <div class="terminal-line"><span class="muted">01</span> <span class="purple">const</span> <span class="blue">developer</span> = {</div>
+            <div class="terminal-line indent"><span class="blue">name</span>: <span class="yellow">"Christian"</span>,</div>
+            <div class="terminal-line indent"><span class="blue">role</span>: <span class="yellow">"IT Student"</span>,</div>
+            <div class="terminal-line indent"><span class="blue">focus</span>: [</div>
+            <div class="terminal-line indent2"><span class="yellow">"Web Development"</span>,</div>
+            <div class="terminal-line indent2"><span class="yellow">"Programming"</span></div>
+            <div class="terminal-line indent">],</div>
+            <div class="terminal-line indent"><span class="blue">status</span>: <span class="green">"Learning every day"</span></div>
+            <div class="terminal-line">};<span class="cursor"></span></div>
+          </div>
+          <div class="terminal-foot"><span>UTF-8</span><span>HTML&nbsp; CSS&nbsp; JS</span><span>100%</span></div>
+        </div>
+        <div class="floating-block block-grass"><span></span></div>
+        <div class="floating-block block-diamond">◆</div>
+        <div class="visual-caption"><span class="caption-square"></span> CRAFTING MY NEXT LEVEL</div>
+      </div>
+      <div class="scroll-hint">SCROLL TO EXPLORE <span>↓</span></div>
+    </section>
+
+    <section class="section-wrap section" id="about">
+      <div class="section-heading"><span class="section-index">01 / PROFILE</span><h2>ABOUT <span class="green-text">ME</span></h2></div>
+      <div class="about-grid">
+        <div class="about-card pixel-panel">
+          <div class="panel-top"><span>PLAYER CARD</span><span class="panel-symbol">▧</span></div>
+          <div class="avatar-frame"><div class="avatar-pixel">C</div><span class="level-tag">LVL. 01</span></div>
+          <h3>CHRISTIAN</h3><p class="role-label">IT STUDENT · ASPIRING DEVELOPER</p>
+          <div class="xp-label"><span>EXPERIENCE</span><span>IN PROGRESS</span></div><div class="xp-bar"><i></i></div>
+        </div>
+        <div class="about-copy">
+          <p class="overline">A LITTLE ABOUT MY JOURNEY</p>
+          <h3>Curious mind.<br><span class="green-text">Builder mindset.</span></h3>
+          <p>I'm an Information Technology student interested in programming, web development, and understanding how technology works. I'm currently building my skills one project at a time.</p>
+          <p>I believe every great developer starts as a beginner. My goal is to keep learning, practice consistently, and turn ideas into useful digital experiences.</p>
+          <div class="mini-stats"><div><strong>03+</strong><span>CORE LANGUAGES</span></div><div><strong>∞</strong><span>THINGS TO LEARN</span></div><div><strong>01</strong><span>GOAL: LEVEL UP</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap section" id="skills">
+      <div class="section-heading"><span class="section-index">02 / INVENTORY</span><h2>MY <span class="green-text">SKILLS</span></h2></div>
+      <p class="section-intro">Tools and technologies I'm learning and using on my developer journey.</p>
+      <div class="inventory">
+        <div class="inventory-head"><span>INVENTORY</span><span>✦ PLAYER ITEMS</span></div>
+        <div class="inventory-grid">
+          <div class="skill-slot"><div class="skill-icon html-icon">&lt;/&gt;</div><strong>HTML</strong><small>STRUCTURE</small></div>
+          <div class="skill-slot"><div class="skill-icon css-icon">✳</div><strong>CSS</strong><small>DESIGN</small></div>
+          <div class="skill-slot"><div class="skill-icon js-icon">JS</div><strong>JAVASCRIPT</strong><small>INTERACTION</small></div>
+          <div class="skill-slot"><div class="skill-icon java-icon">☕</div><strong>JAVA</strong><small>PROGRAMMING</small></div>
+          <div class="skill-slot"><div class="skill-icon git-icon">⌘</div><strong>GIT / GITHUB</strong><small>VERSION CONTROL</small></div>
+          <div class="skill-slot empty-slot"><span>＋</span><small>MORE TO COME</small></div>
+        </div>
+        <div class="inventory-foot"><span>HOTBAR</span><div class="hotbar"><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i></div></div>
+      </div>
+    </section>
+
+    <section class="section-wrap section" id="projects">
+      <div class="section-heading"><span class="section-index">03 / BUILDS</span><h2>FEATURED <span class="green-text">PROJECTS</span></h2></div>
+      <p class="section-intro">A few builds from my learning journey. Replace these sample cards with your actual projects.</p>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-art art-web"><span class="art-label">BUILD_001</span><div class="browser-art"><div></div><div></div><div></div><b>&lt;WEB/&gt;</b></div></div>
+          <div class="project-info"><div class="project-type">WEB DEVELOPMENT</div><h3>Personal Portfolio</h3><p>A website that introduces me, my skills, and the projects I'm working on.</p><div class="tag-row"><span>HTML</span><span>CSS</span><span>JAVASCRIPT</span></div><a href="#contact" class="project-link">ASK ABOUT THIS BUILD ↗</a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-art art-code"><span class="art-label">BUILD_002</span><div class="code-art"><span>public class</span><b>MyProject</b><span>{</span><i>  // learning by doing</i><span>}</span></div></div>
+          <div class="project-info"><div class="project-type">PROGRAMMING</div><h3>Java Practice Programs</h3><p>Small programming exercises that help me understand logic, methods, arrays, and problem-solving.</p><div class="tag-row"><span>JAVA</span><span>LOGIC</span><span>OOP</span></div><a href="#contact" class="project-link">ASK ABOUT THIS BUILD ↗</a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-art art-lab"><span class="art-label">BUILD_003</span><div class="lab-cube"><div class="cube-top"></div><div class="cube-front"></div><div class="cube-side"></div></div></div>
+          <div class="project-info"><div class="project-type">EXPERIMENT / LEARNING</div><h3>Future Build</h3><p>This slot is ready for my next project. More ideas are currently crafting in the workshop.</p><div class="tag-row"><span>COMING SOON</span><span>IN PROGRESS</span></div><a href="#contact" class="project-link">LET'S CONNECT ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="section-wrap contact-inner">
+        <span class="section-index">04 / CONNECTION</span>
+        <h2>LET'S BUILD<br><span class="green-text">SOMETHING</span><br>COOL.</h2>
+        <p>Have a project idea, want to collaborate, or just want to say hello? My inbox is open.</p>
+        <a class="btn btn-primary" href="mailto:your.email@example.com">CONTACT ME <span>↗</span></a>
+        <div class="contact-note">[ Replace the email address with your own before publishing ]</div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="footer-brand">CHRISTIAN<span class="green-text">.DEV</span></div><p>CRAFTED WITH CURIOSITY & CODE.</p><span>© <span id="year"></span> · ALL RIGHTS RESERVED</span></footer>
+</body>
+</html>
