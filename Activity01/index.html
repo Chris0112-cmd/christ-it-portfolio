@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two-Dimensional Arrays | CHRIST IT Portfolio</title>
+<style>
+:root{--bg:#0b0f17;--panel:#121a27;--line:#263449;--text:#edf2fa;--muted:#aab7c8;--blue:#60a5fa;}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:1000px;margin:0 auto;padding:32px 20px 64px}
+a{color:var(--blue)} .back{display:inline-block;margin-bottom:24px;text-decoration:none}
+.kicker{color:var(--blue);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem}
+h1{font-size:clamp(2rem,5vw,3rem);line-height:1.15;margin:.35rem 0}
+p{color:var(--muted)} .panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px;margin:22px 0}
+.codehead{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+button{background:#1e3a5f;color:white;border:1px solid #315b8b;border-radius:9px;padding:9px 14px;cursor:pointer}
+pre{overflow:auto;background:#080c12;border:1px solid #202b3b;border-radius:12px;padding:18px;color:#dbeafe;font:14px/1.65 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre}
+footer{color:var(--muted);font-size:.9rem;margin-top:36px}
+</style></head>
+<body><main>
+<a class="back" href="../index.html">← Back to Activities</a>
+<div class="kicker">Java Laboratory Activity</div>
+<h1>Two-Dimensional Arrays</h1><p>A 3 × 3 two-dimensional array that accepts numbers, displays the array, and calculates row, column, and diagonal sums.</p>
+<section class="panel"><h2>Activity Overview</h2><p>A 3 × 3 two-dimensional array that accepts numbers, displays the array, and calculates row, column, and diagonal sums.</p><p><strong>Source file:</strong> TwoDim.java</p></section>
+<section class="panel"><div class="codehead"><h2>Java Source Code</h2><button onclick="copyCode()">Copy code</button></div>
+<pre><code id="source">import java.util.Scanner;
+public class TwoDim {
+   public static void main(String[] args) {
+       Scanner sc = new Scanner(System.in);
+       char again;
+       do {
+           int arr[][] = new int[3][3];
+           // INPUT
+           for(int r=0; r&lt;3; r++) {
+               for(int c=0; c&lt;3; c++) {
+                   System.out.print(&quot;Enter number: &quot;);
+                   arr[r][c] = sc.nextInt();
+               }
+           }
+           // DISPLAY
+           System.out.println(&quot;\nArray:&quot;);
+           for(int r=0; r&lt;3; r++) {
+               for(int c=0; c&lt;3; c++) {
+                   System.out.printf(&quot;%5d&quot;, arr[r][c]);
+               }
+               System.out.println();
+           }
+           // ROW SUM
+           for(int r=0; r&lt;3; r++) {
+               int sum = 0;
+               for(int c=0; c&lt;3; c++) {
+                   sum += arr[r][c];
+               }
+               System.out.println(&quot;Row Sum: &quot; + sum);
+           }
+           // COLUMN SUM
+           for(int c=0; c&lt;3; c++) {
+               int sum = 0;
+               for(int r=0; r&lt;3; r++) {
+                   sum += arr[r][c];
+               }
+               System.out.println(&quot;Column Sum: &quot; + sum);
+           }
+           // DIAGONAL SUM
+           int d1 = 0, d2 = 0;
+           for(int i=0; i&lt;3; i++) {
+               d1 += arr[i][i];
+               d2 += arr[i][2-i];
+           }
+           System.out.println(&quot;Diagonal Sum 1: &quot; + d1);
+           System.out.println(&quot;Diagonal Sum 2: &quot; + d2);
+           // TRY AGAIN
+           System.out.print(&quot;\nTry again? (Y/N): &quot;);
+           again = sc.next().charAt(0);
+       } while(again == &#x27;Y&#x27; || again == &#x27;y&#x27;);
+       System.out.println(&quot;Program ended.&quot;);
+       sc.close();
+   }
+}</code></pre></section>
+<footer>CHRIST IT Portfolio · Java Programming</footer>
+</main>
+<script>
+function copyCode(){const t=document.getElementById('source').innerText;navigator.clipboard.writeText(t).then(()=>alert('Code copied!')).catch(()=>alert('Copy is not available in this browser.'));}
+</script></body></html>

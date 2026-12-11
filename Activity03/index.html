@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Java Methods | CHRIST IT Portfolio</title>
+<style>
+:root{--bg:#0b0f17;--panel:#121a27;--line:#263449;--text:#edf2fa;--muted:#aab7c8;--blue:#60a5fa;}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:1000px;margin:0 auto;padding:32px 20px 64px}
+a{color:var(--blue)} .back{display:inline-block;margin-bottom:24px;text-decoration:none}
+.kicker{color:var(--blue);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem}
+h1{font-size:clamp(2rem,5vw,3rem);line-height:1.15;margin:.35rem 0}
+p{color:var(--muted)} .panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px;margin:22px 0}
+.codehead{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+button{background:#1e3a5f;color:white;border:1px solid #315b8b;border-radius:9px;padding:9px 14px;cursor:pointer}
+pre{overflow:auto;background:#080c12;border:1px solid #202b3b;border-radius:12px;padding:18px;color:#dbeafe;font:14px/1.65 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre}
+footer{color:var(--muted);font-size:.9rem;margin-top:36px}
+</style></head>
+<body><main>
+<a class="back" href="../index.html">← Back to Activities</a>
+<div class="kicker">Java Laboratory Activity</div>
+<h1>Java Methods</h1><p>A grade computation program that collects student information and three grades, calculates the average, determines remarks, and assigns an equivalent.</p>
+<section class="panel"><h2>Activity Overview</h2><p>A grade computation program that collects student information and three grades, calculates the average, determines remarks, and assigns an equivalent.</p><p><strong>Source file:</strong> GradeComputation.java</p></section>
+<section class="panel"><div class="codehead"><h2>Java Source Code</h2><button onclick="copyCode()">Copy code</button></div>
+<pre><code id="source">import java.util.Scanner;
+public class GradeComputation {
+   //method 1 getAverage()
+   public static double getAverage(double gr1, double gr2, double gr3)
+   {
+       double ave = (gr1+gr2+gr3)/3;
+       return ave;
+   }
+   //method 2 getRemarks()
+   public static String getRemarks(double ave)
+   {
+       if (ave&gt;=60){
+           return &quot;Passed&quot;;
+       }
+       else{
+           return &quot;Failed&quot;;
+       }
+   }
+   //method 3 displayResult()
+   public static void displayResult(double tempAve)
+   {
+       double a = tempAve;
+       String remarks = getRemarks(a);
+       String equiv = getEquiv(a);
+       System.out.println(&quot;--------------------------&quot;);
+       System.out.println(&quot;Average is: &quot;+a);
+       System.out.println(&quot;Remark is: &quot;+remarks);
+       System.out.println(&quot;Equivalent is: &quot;+equiv);
+   }
+   //method 4 studInfo()
+   public static void studentInfo()
+   {
+       Scanner input = new Scanner(System.in);
+       System.out.println(&quot;--------------------------&quot;);
+       System.out.println(&quot;Enter Student Number: &quot;);
+       String studNum = input.nextLine();
+       System.out.println(&quot;Enter Course: &quot;);
+       String course = input.nextLine();
+       System.out.println(&quot;Enter Year Level: &quot;);
+       String yearLevel = input.nextLine();
+       System.out.println(&quot;Student Number: &quot;+studNum);
+       System.out.println(&quot;Course: &quot;+course);
+       System.out.println(&quot;Year Level: &quot;+yearLevel);
+   }
+   //method 5 getEquiv()
+   public static String getEquiv(double ave)
+   {
+       if (ave&gt;=90){
+           return &quot;A&quot;;
+       }
+       else if (ave&gt;=83){
+           return &quot;B&quot;;
+       }
+       else if (ave&gt;=75){
+           return &quot;C&quot;;
+       }
+       else if (ave&gt;=60){
+           return &quot;D&quot;;
+       }
+       else{
+           return &quot;F&quot;;
+       }
+   }
+   public static void main(String[] args)
+   {
+       Scanner input = new Scanner(System.in);
+       //Student Information
+       studentInfo();
+       System.out.println(&quot;--------------------------&quot;);
+       System.out.print(&quot;Enter grade 1: &quot;);
+       double grade1 = input.nextDouble();
+       System.out.print(&quot;Enter grade 2: &quot;);
+       double grade2 = input.nextDouble();
+       System.out.print(&quot;Enter grade 3: &quot;);
+       double grade3 = input.nextDouble();
+       double a = getAverage(grade1,grade2,grade3);
+       displayResult(a);
+       System.out.println(&quot;--------------------------&quot;);
+   }
+}</code></pre></section>
+<footer>CHRIST IT Portfolio · Java Programming</footer>
+</main>
+<script>
+function copyCode(){const t=document.getElementById('source').innerText;navigator.clipboard.writeText(t).then(()=>alert('Code copied!')).catch(()=>alert('Copy is not available in this browser.'));}
+</script></body></html>
